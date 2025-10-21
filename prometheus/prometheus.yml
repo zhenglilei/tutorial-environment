@@ -14,3 +14,8 @@ scrape_configs:
 
     static_configs:
       - targets: ["app:80"]
+
+  - job_name: 'supply_chain_risk_events'
+    static_configs:
+      - targets: ['10.101.100.20:17100']
+    metrics_path: '/api/v1/system/metrics'
